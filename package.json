@@ -11,6 +11,6 @@
 		"firebase": "^13.4.0",
 		"gtfs-realtime-bindings": "^3.0.0",
 		"mathjax": "^3.2.2",
-		"sharp": "^0.35.5"
+		"sharp": "^0.35.6"
 	}
 }
