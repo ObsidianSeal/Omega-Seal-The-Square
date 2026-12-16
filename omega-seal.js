@@ -865,6 +865,7 @@ const mentionResponses = [
 	"Good afternoon, this is your 13:34 westbound Kitchener Line train making all station stops to Kitchener. My name is Omega Seal, your Customer Service Ambassador located in accessibility coach 2435 approximately in the middle of the train. On behalf of GO Transit and the operating crew, thank you for riding with us today. Our first station stop is Bloor, Bloor is our first station stop.",
 	"begone",
 	"not funny, didn’t laugh",
+	"go to sleep",
 	// images
 	"https://media.tenor.com/vtQAn0rWsPkAAAAe/shocked-banana.png",
 	"https://ite.fyi/assets/png/omega-seal/next-week-has-been-exhausting-cat.png",
@@ -881,6 +882,7 @@ const mentionResponses = [
 	"https://ite.fyi/assets/png/omega-seal/monke.png",
 	"https://ite.fyi/assets/png/omega-seal/piano-fly.png",
 	"https://ite.fyi/assets/png/omega-seal/seal-of-approval.png",
+	"https://ite.fyi/assets/png/omega-seal/invested.png",
 	// GIFs
 	"https://tenor.com/view/peak-peak-game-stare-roblox-funny-gif-14204149163935063245",
 	"https://tenor.com/view/dog-funny-dog-dog-nose-big-nose-smelling-gif-8587307285099365553",
@@ -944,6 +946,7 @@ const specialResponses = [
 	"bruh I just did",
 	"sir yes sir right away sir",
 	":expressionless:",
+	"fine",
 ];
 client.on("messageCreate", (message) => {
 	try {
