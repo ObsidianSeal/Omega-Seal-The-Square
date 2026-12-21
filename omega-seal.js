@@ -749,7 +749,7 @@ client.on("guildMemberAdd", async (member) => {
 			],
 			"1451787499109089497": [
 				"1451787501378343075",
-				`## <:afgcircle:1451795376750465144> Welcome to ALL FUN & GAMES <@${memberID}>! <:afgcircle:1451795376750465144>\n-# member #${memberCount}\n- please read the <#1451794710447525962>\n- catch up on the latest <#1451790467305050196>\n- check out the <#1451794754324136026>\n- say hi to everyone else here in <#1451787501378343075> and then head over to the many game-specific channels!\n-# <@390612175137406978> will verify your game ownership and apply the relevant roles`,
+				`## <:afgcircle:1451795376750465144> Welcome to ALL FUN & GAMES <@${memberID}>! <:afgcircle:1451795376750465144>\n-# member #${memberCount}\n- please read the <#1451794710447525962>\n- catch up on the latest <#1451790467305050196>\n- check out the <#1451794754324136026>\n- say hi to everyone else here in <#1451787501378343075> and then head over to the many game-specific channels!\n-# <@390612175137406978> will verify your game ownership and apply the relevant roles — make sure you’re Steam friends`,
 			],
 			"1193403835272679424": [
 				"1193403835914391557",
