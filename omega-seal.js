@@ -784,7 +784,6 @@ const mentionResponses = [
 	"._.",
 	"o.o",
 	"0.o",
-	"o.0",
 	"WHAT",
 	"huh?",
 	"yes",
@@ -904,6 +903,7 @@ const mentionResponses = [
 	"don’t care",
 	"hmmmmm, you should listen to https://ite.fyi/playlist",
 	"I wonder who last set the [wordlelele](https://pinniped.page/w)",
+	"I cannot see the future",
 	// images
 	"https://media.tenor.com/vtQAn0rWsPkAAAAe/shocked-banana.png",
 	"https://ite.fyi/assets/png/omega-seal/next-week-has-been-exhausting-cat.png",
@@ -924,7 +924,6 @@ const mentionResponses = [
 	// GIFs
 	"https://tenor.com/view/peak-peak-game-stare-roblox-funny-gif-14204149163935063245",
 	"https://tenor.com/view/dog-funny-dog-dog-nose-big-nose-smelling-gif-8587307285099365553",
-	"https://tenor.com/view/madeline-celeste-celeste-game-celeste-madeline-get-silly-gif-2583692932322118232",
 	"https://tenor.com/view/celeste-game-madeline-celeste-mountain-celeste-game-gif-5143604707485029548",
 	"https://tenor.com/view/looker-peak-game-peak-aggrocrab-looking-gif-17841365269857828453",
 	"https://tenor.com/view/bebe-gif-5526812072482676565",
@@ -963,6 +962,7 @@ const mentionResponses = [
 	"https://klipy.com/gifs/mishel",
 	"https://klipy.com/gifs/happywithoutjt-deer",
 	"https://klipy.com/gifs/usagi-belly-rub",
+	"https://klipy.com/gifs/madeline-celeste-1",
 	"https://ite.fyi/assets/gif/omega-seal/itst-thanks.gif",
 	"https://ite.fyi/assets/gif/omega-seal/actually-no.gif",
 	"https://ite.fyi/assets/gif/omega-seal/he-fall.gif",
