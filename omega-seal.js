@@ -1,5 +1,5 @@
 // VERSION
-const VERSION = "1.10.1";
+const VERSION = "1.11.0";
 
 // IMPORTS
 const { fApiKey, fAppId, fAuthDomain, fDatabaseURL, fMessagingSenderId, fProjectId, fStorageBucket, token } = require("./config.json");
@@ -791,7 +791,6 @@ const mentionResponses = [
 	"get silly, some say",
 	"don’t be daft",
 	"woah",
-	"HUH",
 	"WOW",
 	"excuse me",
 	"mmmmmmm large celery",
@@ -801,7 +800,6 @@ const mentionResponses = [
 	"...",
 	"erm",
 	"oops",
-	"skull emoji",
 	"SKULL EMOJI",
 	"actually no",
 	"literally",
@@ -893,7 +891,6 @@ const mentionResponses = [
 	"9",
 	"10",
 	"that’s nice but have you read https://ite.fyi/bot",
-	"to clarify, my pronouns are let’s/go",
 	"“happiness can happen in every channel”",
 	"I love you",
 	"0.5% chance of getting this response by the way",
@@ -904,6 +901,9 @@ const mentionResponses = [
 	"hmmmmm, you should listen to https://ite.fyi/playlist",
 	"I wonder who last set the [wordlelele](https://pinniped.page/w)",
 	"I cannot see the future",
+	"the secret ingredient is crime",
+	"LISAN AL-GAIB :pray:",
+	"1355 lines of code BTW (this message is on line 906)",
 	// images
 	"https://media.tenor.com/vtQAn0rWsPkAAAAe/shocked-banana.png",
 	"https://ite.fyi/assets/png/omega-seal/next-week-has-been-exhausting-cat.png",
@@ -996,6 +996,7 @@ const specialResponses = [
 	"sigh",
 	"sheesh alright",
 ];
+let usage = {};
 client.on("messageCreate", (message) => {
 	try {
 		if (message.author.bot) return;
@@ -1009,8 +1010,11 @@ client.on("messageCreate", (message) => {
 			} else {
 				response = mentionResponses[Math.floor(Math.random() * mentionResponses.length)];
 			}
+			if (message.author.id in usage) usage[message.author.id]++;
+			else usage[message.author.id] = 1;
 			message.reply(response);
-			conversationLogMessage(message, response);
+			if (usage[message.author.id] % 10 == 0) message.reply(`📊 You have mentioned <@960236750830194688> **__${usage[message.author.id]} times__** since <t:${Math.round(startTime / 1000)}:R>. Just something to think about.`);
+			conversationLogMessage(message, `${response} (#${usage[message.author.id]})`);
 		}
 	} catch (error) {
 		conversationErrorMessage(message, error);
@@ -1176,7 +1180,7 @@ function wordleleleListener() {
 			let n = "";
 			if ([8, 11, 18].includes(receivedData.length)) n = "n";
 			try {
-				await client.channels.cache.get("1490729689239519312").send(`:bell: Someone set the [wordlelele](https://pinniped.page/w) <t:${Math.round(lastWordleleleTime / 1000)}:R> to a${n} ${receivedData.length}-letter word!`);
+				await client.channels.cache.get("1583977212795687025").send(`:bell: Someone set the [wordlelele](https://pinniped.page/w) <t:${Math.round(lastWordleleleTime / 1000)}:R> to a${n} ${receivedData.length}-letter word!`);
 				otherLogMessage("sent wordlelele alert");
 			} catch (error) {
 				otherErrorMessage(error);
